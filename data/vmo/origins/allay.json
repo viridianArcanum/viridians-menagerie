@@ -1,0 +1,16 @@
+{
+    "name": "Alleve",
+    "description": "(Allay)",
+    "powers": [
+        "vmo:allay/hover",
+        "vmo:allay/item_sight",
+        "vmo:allay/extra_inventory",
+        "vmo:allay/water_walk_damage_when_submerged",
+        "vmo:allay/particles_glow"
+    ],
+    "icon": {
+        "item": "minecraft:amethyst_shard"
+    },
+    "order": 0,
+    "impact": 2
+}
