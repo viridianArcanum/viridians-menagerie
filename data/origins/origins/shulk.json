@@ -1,0 +1,9 @@
+{
+    "icon": {
+        "item": "minecraft:shulker_shell"
+    },
+    "order": 0,
+    "impact": 2,
+    "unchoosable": true,
+    "loading_priority": 10
+}
