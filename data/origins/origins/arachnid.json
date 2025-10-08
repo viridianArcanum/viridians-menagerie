@@ -1,0 +1,9 @@
+{
+    "icon": {
+        "item": "minecraft:cobweb"
+    },
+    "order": 0,
+    "impact": 1,
+    "unchoosable": true,
+    "loading_priority": 10
+}
