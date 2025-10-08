@@ -1,0 +1,23 @@
+{
+    "name": "size",
+    "gui_title": {
+        "choose_origin": "Choose a size.",
+        "view_origin": "This is your chosen size."
+    },
+    "order": 10,
+    "origins": [
+        {
+            "condition": {
+                "type": "origins:origin",
+                "origin": "vmo:allay",
+                "layer": "origins:origin"
+            },
+            "origins": [
+                "size:standard",
+                "size:small",
+                "size:tiny"
+            ]
+        }
+    ],
+    "allow_random": true
+}
