@@ -1,0 +1,15 @@
+{
+    "name": "Light Armor",
+    "description": "Too much armor prevents you from flying.",
+    "type": "origins:prevent_elytra_flight",
+    "entity_action": {
+        "type": "origins:execute_command",
+        "command": "tellraw @s {\"text\":\"You are too heavy!\",\"color\":\"red\"}"
+    },
+    "condition": {
+        "type": "origins:attribute",
+        "attribute": "minecraft:generic.armor",
+        "comparison": ">=",
+        "compare_to": 14.0
+    }
+}

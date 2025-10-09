@@ -28,6 +28,18 @@
                 "size:standard",
                 "size:small"
             ]
+        },
+        {
+            "condition": {
+                "type": "origins:origin",
+                "origin": "vmo:bat",
+                "layer": "origins:origin"
+            },
+            "origins": [
+                "size:standard",
+                "size:small",
+                "size:tiny"
+            ]
         }
     ],
     "allow_random": true

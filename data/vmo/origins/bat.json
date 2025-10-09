@@ -1,0 +1,16 @@
+{
+	"name": "Leatherwing",
+	"description": "(Bat)",
+	"powers": [
+		"vmo:flight",
+		"vmo:night_vision",
+		"vmo:bat/sonar",
+		"origins:aerial_combatant",
+		"vmo:heavy_armor"
+	],
+	"icon": {
+		"item": "minecraft:brown_dye"
+	},
+	"order": 0,
+	"impact": 1
+}
