@@ -40,6 +40,18 @@
                 "size:small",
                 "size:tiny"
             ]
+        },
+        {
+            "condition": {
+                "type": "origins:origin",
+                "origin": "vmo:bee",
+                "layer": "origins:origin"
+            },
+            "origins": [
+                "size:standard",
+                "size:small",
+                "size:tiny"
+            ]
         }
     ],
     "allow_random": true
