@@ -17,6 +17,17 @@
                 "size:small",
                 "size:tiny"
             ]
+        },
+        {
+            "condition": {
+                "type": "origins:origin",
+                "origin": "vmo:axolotl",
+                "layer": "origins:origin"
+            },
+            "origins": [
+                "size:standard",
+                "size:small"
+            ]
         }
     ],
     "allow_random": true

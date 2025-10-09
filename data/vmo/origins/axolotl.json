@@ -1,0 +1,20 @@
+{
+	"name": "Axolotlaca",
+	"description": "(Axolotl)",
+	"powers": [
+		"vmo:amphibious",
+		"vmo:aquatic_adaptations",
+		"vmo:axolotl/play_dead",
+		"vmo:axolotl/cure_fatigue",
+		"origins:carnivore",
+		"origins:aquatic",
+		"origins:conduit_power_on_land",
+		"origins:air_from_potions",
+		"vmo:axolotl/fatigue_immunity"
+	],
+	"icon": {
+		"item": "minecraft:axolotl_bucket"
+	},
+	"order": 0,
+	"impact": 2
+}

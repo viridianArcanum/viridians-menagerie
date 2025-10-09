@@ -1,0 +1,79 @@
+{
+    "name": "Aquatic Adaptations",
+    "description": "Your underwater swimming speed and underwater mining speed are increased. You have perfect vision underwater. You do not float or sink unless you want to.",
+    "type": "origins:multiple",
+    "swim_speed": {
+        "type": "origins:attribute",
+        "modifier": {
+            "name": "*:*",
+            "attribute": "additionalentityattributes:water_speed",
+            "value": 1.5,
+		    "operation": "multiply_base"
+        }
+    },
+    "underwater": {
+        "type": "origins:modify_break_speed",
+        "modifier": {
+            "operation": "multiply_base",
+            "value": 4
+        },
+        "condition": {
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "type": "origins:submerged_in",
+                    "fluid": "minecraft:water"
+                },
+                {
+                    "type": "origins:enchantment",
+                    "enchantment": "minecraft:aqua_affinity",
+                    "comparison": "==",
+                    "compare_to": 0
+                }
+            ]
+        }
+    },
+    "ungrounded": {
+        "type": "origins:modify_break_speed",
+        "modifier": {
+            "operation": "multiply_base",
+            "value": 4
+        },
+        "condition": {
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "type": "origins:fluid_height",
+                    "fluid": "minecraft:water",
+                    "comparison": ">",
+                    "compare_to": 0
+                },
+                {
+                    "type": "origins:on_block",
+                    "inverted": true
+                }
+            ]
+        }
+    },
+    "vision": {
+		"type": "origins:night_vision",
+		"strength": 1.0,
+		"condition": {
+            "type": "origins:submerged_in",
+            "fluid": "minecraft:water"
+        }
+	},
+    "like_water": {
+        "type": "origins:action_on_callback",
+        "entity_action_chosen": {
+            "type": "origins:grant_power",
+            "power": "origins:like_water",
+            "source": "*:*"
+        },
+        "entity_action_lost": {
+            "type": "origins:revoke_power",
+            "power": "origins:like_water",
+            "source": "*:*"
+        }
+    }
+}
