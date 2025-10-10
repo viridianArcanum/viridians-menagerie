@@ -2,7 +2,7 @@
 	"name": "Honey Nymph",
 	"description": "(Bee)",
 	"powers": [
-		"vmo:bee/hover",
+		"vmo:hover",
 		"vmo:bee/honey",
 		"vmo:bee/stinger",
 		"vmo:bee/nest",

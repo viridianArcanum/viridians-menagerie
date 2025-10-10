@@ -1,6 +1,6 @@
 {
     "name": "Hover",
-    "description": "You are able to gently float through the air. You have permanent slow falling unless you sneak. Bonuses to your ground speed apply to your air speed.",
+    "description": "You are able to gently float through the air.",
     "type": "origins:multiple",
     "resource": {
         "type": "origins:resource",
@@ -9,8 +9,8 @@
         "start_value": 300,
         "hud_render": {
             "should_render": true,
-            "sprite_location": "origins:textures/gui/community/spiderkolo/resource_bar_02.png",
-            "bar_index": 15,
+            "sprite_location": "origins:textures/gui/community/huang/resource_bar_02.png",
+            "bar_index": 0,
             "condition": {
                 "type": "origins:resource",
                 "resource": "*:*_resource",
@@ -28,7 +28,18 @@
             "change": 1
         },
         "condition": {
-            "type": "origins:on_block"
+            "type": "origins:or",
+            "conditions": [
+                {
+                    "type": "origins:on_block"
+                },
+                {
+                    "type": "origins:fluid_height",
+                    "fluid": "minecraft:lava",
+                    "comparison": ">",
+                    "compare_to": 0
+                }
+            ]
         }
     },
     "hover": {

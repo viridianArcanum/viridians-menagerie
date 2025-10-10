@@ -2,7 +2,7 @@
     "name": "Alleve",
     "description": "(Allay)",
     "powers": [
-        "vmo:allay/hover",
+        "vmo:hover",
         "vmo:allay/item_sight",
         "vmo:allay/extra_inventory",
         "vmo:allay/water_walk_damage_when_submerged",
