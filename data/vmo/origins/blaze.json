@@ -1,0 +1,20 @@
+{
+    "name": "Blazeborn",
+    "description": "(Blaze)",
+    "powers": [
+        "origins:fire_immunity",
+        "vmo:hover",
+        "vmo:blaze/fireball",
+        "vmo:blaze/fire_aspect",
+        "vmo:lava_affinity",
+        "origins:water_vulnerability",
+        "origins:flame_particles",
+        "origins:damage_from_snowballs",
+        "origins:damage_from_potions"
+    ],
+    "icon": {
+        "item": "minecraft:blaze_powder"
+    },
+    "order": 0,
+    "impact": 3
+}
